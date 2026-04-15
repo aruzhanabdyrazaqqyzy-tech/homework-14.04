@@ -1,112 +1,90 @@
-let dn = document.querySelector(".dene");
-dn.style.backgroundColor = 'hsl(185, 41%, 84%)';
-dn.style.display = 'flex';
-dn.style.flexDirection = 'column';
-dn.style.alignItems = 'center';
-dn.style.justifyContent = 'center';
-dn.style.minHeight = '100vh';
-dn.style.margin = '0';
-dn.style.fontFamily = '"Space Mono", monospace';
+let dn = document.querySelector(".dene")
+dn.style.backgroundColor = 'skyblue'
+dn.style.display = 'flex'
+dn.style.flexDirection = 'column'
+dn.style.alignItems = 'center'
+dn.style.justifyContent = 'center'
 
-let hb = document.querySelector(".h1");
-hb.style.margin = '40px 0';
+let hb = document.querySelector(".h1")
+hb.style.color = 'lightgreen'
 
-let cn = document.querySelector(".container");
-cn.style.backgroundColor = 'hsl(0, 100%, 100%)';
-cn.style.width = '800px';
-cn.style.borderRadius = '20px';
-cn.style.display = 'flex';
-cn.style.padding = '32px';
-cn.style.gap = '40px';
+let cn = document.querySelector(".container")
+cn.style.backgroundColor = 'white'
+cn.style.width = '50%'
+cn.style.borderRadius = '10px'
+cn.style.display = 'flex'
+cn.style.flexDirection = 'row'
+cn.style.alignItems = 'center'
+cn.style.gap = '20px'
+cn.style.padding = '20px'
 
-let lf = document.querySelector(".left");
-lf.style.flex = '1';
-lf.style.display = 'flex';
-lf.style.flexDirection = 'column';
-lf.style.gap = '32px';
+let lf = document.querySelector(".left")
+lf.style.display = 'flex'
+lf.style.flexDirection = 'column'
+lf.style.gap = '10px'
 
-document.querySelectorAll("h2, .heki").forEach(h => {
-  h.style.color = 'hsl(186, 14%, 43%)';
-  h.style.fontSize = '16px';
-  h.style.marginBottom = '8px';
-});
+let rt = document.querySelector(".right")
+rt.style.backgroundColor = '#00494d'
+rt.style.color = 'white'
+rt.style.padding = '20px'
+rt.style.borderRadius = '10px'
+rt.style.display = 'flex'
+rt.style.flexDirection = 'column'
+rt.style.justifyContent = 'space-between'
+rt.style.width = '50%'
 
-let sh = document.querySelectorAll(".search");
+let fr = document.querySelector(".first")
+fr.style.display = 'flex'
+fr.style.flexDirection = 'column'
+fr.style.gap = '5px'
+
+let he = document.querySelector(".h2")
+he.style.color = 'gray'
+
+let heki = document.querySelector(".heki")
+heki.style.color = 'gray'
+
+let sh = document.querySelectorAll(".search")
 sh.forEach(input => {
-  input.style.width = '100%';
-  input.style.boxSizing = 'border-box';
-  input.style.padding = '10px 15px';
-  input.style.backgroundColor = 'hsl(189, 47%, 97%)';
-  input.style.border = 'none';
-  input.style.borderRadius = '5px';
-  input.style.textAlign = 'right';
-  input.style.fontSize = '24px';
-  input.style.fontWeight = 'bold';
-  input.style.color = 'hsl(183, 100%, 15%)';
-  input.style.outline = 'none';
-});
+  input.style.width = '100%'
+  input.style.padding = '8px'
+})
 
-let b = document.querySelector(".box");
-b.style.display = 'grid';
-b.style.gridTemplateColumns = 'repeat(3, 1fr)';
-b.style.gap = '14px';
+let b = document.querySelector(".box")
+b.style.display = 'flex'
+b.style.flexDirection = 'column'
+b.style.gap = '5px'
 
-document.querySelector(".birbox").style.display = 'contents';
-document.querySelector(".ekibox").style.display = 'contents';
+let b1 = document.querySelector(".birbox")
+let b2 = document.querySelector(".ekibox")
 
-let buttons = document.querySelectorAll("button");
+b1.style.display = 'flex'
+b1.style.gap = '5px'
+
+b2.style.display = 'flex'
+b2.style.gap = '5px'
+
+let buttons = document.querySelectorAll("button")
 buttons.forEach(btn => {
-  btn.style.backgroundColor = 'hsl(183, 100%, 15%)';
-  btn.style.color = 'hsl(0, 100%, 100%)';
+  btn.style.backgroundColor = '#00494d'
+  btn.style.color = 'white'
+  btn.style.border = 'none'
+  btn.style.padding = '10px'
+  btn.style.borderRadius = '5px'
+  btn.style.cursor = 'pointer'
+})
 
-  btn.style.padding = '10px';
-  btn.style.borderRadius = '5px';
-  btn.style.fontSize = '20px';
-});
+let hg = document.querySelector(".h2")
+hg.style.color = 'gray'
 
-let customBtn = buttons[5];
-customBtn.style.backgroundColor = 'hsl(189, 47%, 97%)';
-customBtn.style.color = 'hsl(186, 14%, 43%)';
 
-let rt = document.querySelector(".right");
+let bi = document.querySelector(".bir")
+bi.forEach(bir =>{
+bi.style.display = 'flex'
+bi.style.flexDirection = 'column'
+bi.style.gap = '5px'
+}
 
-rt.style.backgroundColor = 'hsl(183, 100%, 15%)';
-rt.style.padding = '40px';
-rt.style.borderRadius = '15px';
-rt.style.display = 'flex';
-rt.style.flexDirection = 'column';
+)
 
-let outputs = document.querySelectorAll(".right h1");
-outputs.forEach(h1 => {
-  h1.style.color = 'hsl(172, 67%, 45%)';
-  h1.style.fontSize = '40px';
 
-});
-
-let displayRows = document.querySelectorAll(".bir, .azty");
-displayRows.forEach(row => {
-  row.style.display = 'flex';
-  row.style.justifyContent = 'space-between';
-  row.style.alignItems = 'center';
-  row.style.marginBottom = '40px';
-});
-
-document.querySelectorAll(".right p").forEach(p => {
-  p.style.color = 'hsl(184, 14%, 56%)';
-  p.style.fontSize = '13px';
-  p.style.margin = '0';
-});
-
-document.querySelectorAll(".right h3, .right h2").forEach(h => {
-  h.style.color = 'hsl(0, 100%, 100%)';
-  h.style.fontSize = '16px';
-  h.style.margin = '0';
-});
-
-let reBtn = document.querySelector(".right > button");
-reBtn.style.marginTop = 'auto';
-reBtn.style.backgroundColor = 'hsl(172, 67%, 45%)';
-reBtn.style.color = 'hsl(183, 100%, 15%)';
-reBtn.style.fontWeight = 'bold';
-reBtn.style.textTransform = 'uppercase';
-reBtn.style.opacity = '1';
